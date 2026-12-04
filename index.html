@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#14251f">
+<title>RLC | Ramdhan Labour Contractor</title>
+<style>
+:root{--bg:#f4f6f4;--panel:#fff;--ink:#18231f;--muted:#718078;--line:#e5ebe7;--green:#176b4b;--green2:#e8f4ed;--nav:#14251f;--red:#b84242;--amber:#9b6a19;--shadow:0 8px 28px rgba(20,37,31,.06)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+button,input,select{font:inherit}button{cursor:pointer}.app{min-height:100vh;display:grid;grid-template-columns:250px 1fr}
+.sidebar{background:var(--nav);color:#fff;padding:24px 16px;display:flex;flex-direction:column;gap:24px}.brand{padding:4px 10px}.brand-mark{width:38px;height:38px;border-radius:12px;background:#d9efe2;color:#14563d;display:grid;place-items:center;font-weight:900;font-size:17px;margin-bottom:12px}.brand h1{font-size:17px;margin:0;letter-spacing:.2px}.brand p{margin:4px 0 0;color:#aebdb5;font-size:11px;letter-spacing:1.2px;text-transform:uppercase}.nav-label{color:#81948a;font-size:10px;font-weight:700;letter-spacing:1.4px;padding:0 12px;margin-bottom:7px}.nav{display:grid;gap:5px}.nav button{border:0;background:transparent;color:#c6d2cb;text-align:left;padding:11px 12px;border-radius:9px;display:flex;align-items:center;gap:12px}.nav button:hover,.nav button.active{background:#294237;color:#fff}.nav .ico{width:19px;text-align:center;font-size:16px}.side-foot{margin-top:auto;padding:12px;color:#93a69b;font-size:11px;border-top:1px solid #2b4036}
+main{min-width:0;padding:28px 34px 50px}.topbar{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:26px}.eyebrow{color:var(--green);font-size:11px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase}.topbar h2{margin:4px 0 0;font-size:26px;letter-spacing:-.7px}.today{color:var(--muted);font-size:12px}.page{display:none}.page.active{display:block}.grid{display:grid;gap:15px}.stats{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:20px}.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--shadow)}.stat-top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px}.stat-icon{width:34px;height:34px;border-radius:10px;background:var(--green2);display:grid;place-items:center;color:var(--green);font-size:16px}.stat-value{font-size:27px;font-weight:750;letter-spacing:-.8px;margin-top:13px}.stat-note{font-size:11px;color:var(--muted);margin-top:3px}.two-col{grid-template-columns:1.25fr .75fr}.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:15px}.section-head h3{margin:0;font-size:15px}.section-head p{margin:3px 0 0;color:var(--muted);font-size:11px}.company-list{display:grid;gap:10px}.company-row{display:flex;align-items:center;gap:12px;padding:12px;border:1px solid var(--line);border-radius:11px}.company-symbol{width:37px;height:37px;border-radius:10px;background:#f0f4f1;display:grid;place-items:center;color:var(--green);font-weight:800}.company-row strong{display:block;font-size:13px}.company-row small{color:var(--muted)}.push{margin-left:auto}.pill{display:inline-flex;padding:4px 8px;border-radius:20px;font-size:10px;font-weight:700;background:#eef3ef;color:#52635a}.pill.green{background:#e7f4eb;color:#176b4b}.pill.red{background:#fbecec;color:#a43e3e}.toolbar{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:14px}.field{display:flex;flex-direction:column;gap:5px;min-width:0}.field label{font-size:11px;color:#617168;font-weight:700}.field input,.field select,.toolbar input,.toolbar select{border:1px solid #dce5df;border-radius:9px;padding:10px 11px;background:#fff;color:var(--ink);outline:none;min-width:0}.field input:focus,.field select:focus,.toolbar input:focus,.toolbar select:focus{border-color:#5a9a78;box-shadow:0 0 0 3px #e7f3eb}.toolbar input,.toolbar select{height:38px}.btn{border:1px solid #dce5df;background:#fff;color:var(--ink);border-radius:9px;padding:9px 13px;font-weight:650;font-size:12px}.btn:hover{background:#f7faf8}.btn.primary{background:var(--green);border-color:var(--green);color:#fff}.btn.primary:hover{background:#10583d}.btn.danger{color:var(--red);border-color:#f0d7d7}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:12px;background:#fff}table{width:100%;border-collapse:collapse;white-space:nowrap}th{text-align:left;background:#f8faf8;color:#748178;font-size:10px;letter-spacing:.7px;text-transform:uppercase;padding:12px 14px}td{padding:13px 14px;border-top:1px solid #edf1ee;font-size:12px}td strong{font-size:12px}.muted{color:var(--muted)}.empty{text-align:center;padding:34px;color:var(--muted)}.empty b{display:block;color:var(--ink);margin-bottom:4px}.actions{display:flex;gap:6px}.link-btn{border:0;background:transparent;color:var(--green);font-weight:700;font-size:11px;padding:4px}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.form-grid .full{grid-column:1/-1}.modal-backdrop{position:fixed;inset:0;background:rgba(11,24,18,.48);display:none;align-items:center;justify-content:center;padding:18px;z-index:10}.modal-backdrop.show{display:flex}.modal{width:min(520px,100%);max-height:90vh;overflow:auto;background:#fff;border-radius:16px;padding:22px;box-shadow:0 24px 80px #0003}.modal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.modal-head h3{margin:0;font-size:17px}.close{border:0;background:#f0f3f1;border-radius:8px;width:30px;height:30px;font-size:18px}.modal-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:18px}.notice{padding:12px 14px;background:#f1f6f2;border:1px solid #e0ebe3;border-radius:10px;color:#4e6256;font-size:11px;margin-bottom:15px}.balance{font-weight:800;color:var(--green)}.mobile-menu{display:none}
+@media(max-width:900px){.app{grid-template-columns:210px 1fr}.stats{grid-template-columns:repeat(2,1fr)}main{padding:24px 20px}}
+@media(max-width:650px){.app{display:block}.sidebar{position:fixed;z-index:5;left:-260px;top:0;bottom:0;width:250px;transition:left .2s}.sidebar.open{left:0}.mobile-menu{display:inline-flex}.topbar{align-items:flex-start}.topbar h2{font-size:22px}.today{display:none}main{padding:20px 14px 40px}.stats{gap:9px}.card{padding:14px}.stat-value{font-size:23px}.two-col{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.form-grid .full{grid-column:auto}}
+
+#loginScreen{position:fixed;inset:0;z-index:50;background:#f4f6f4;display:grid;place-items:center;padding:20px}
+.login-card{width:min(420px,100%);background:#fff;border:1px solid #e5ebe7;border-radius:16px;padding:28px;box-shadow:0 8px 28px rgba(20,37,31,.08)}
+.login-card h2{margin:0 0 6px}.login-card p{color:#718078;font-size:13px;margin:0 0 20px}
+.login-card .field{margin:13px 0}.login-card input{width:100%;border:1px solid #dce5df;border-radius:9px;padding:12px}
+.login-error{color:#b84242;font-size:12px;min-height:18px;margin-top:10px}
+#appShell{display:none}#signOutBtn{margin-left:10px}
+
+</style>
+</head>
+<body>
+<div id="loginScreen">
+  <form class="login-card" id="loginForm">
+    <div class="brand-mark">RLC</div>
+    <h2>RLC Admin Login</h2>
+    <p>Sign in to manage workforce records.</p>
+    <div class="field"><label for="loginEmail">Email address</label><input id="loginEmail" type="email" autocomplete="username" required></div>
+    <div class="field"><label for="loginPassword">Password</label><input id="loginPassword" type="password" autocomplete="current-password" required></div>
+    <button class="btn primary" style="width:100%;margin-top:8px" type="submit" id="loginSubmit">Sign in</button>
+    <div class="login-error" id="loginError" role="alert"></div>
+  </form>
+</div>
+<div id="appShell">
+<div class="app">
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><div class="brand-mark">RLC</div><h1>Ramdhan Labour</h1><p>Contractor management</p></div>
+  <div><div class="nav-label">WORKSPACE</div><nav class="nav">
+    <button class="active" data-page="dashboard"><span class="ico">▦</span>Dashboard</button>
+    <button data-page="companies"><span class="ico">▤</span>Companies</button>
+    <button data-page="employees"><span class="ico">♙</span>Employees</button>
+    <button data-page="attendance"><span class="ico">▣</span>Attendance</button>
+    <button data-page="advances"><span class="ico">₹</span>Advance register</button>
+  </nav></div>
+  <div class="side-foot">RLC · Workforce records<br>Prototype v1.0</div>
+</aside>
+<main>
+  <header class="topbar"><div style="display:flex;align-items:center;gap:12px"><button class="btn mobile-menu" id="menuBtn">☰</button><div><div class="eyebrow">Ramdhan Labour Contractor</div><h2 id="pageTitle">Dashboard</h2></div></div><div><span class="today" id="todayLabel"></span> <button class="btn" id="signOutBtn">Sign out</button></div></header>
+
+  <section class="page active" id="dashboard">
+    <div class="grid stats">
+      <div class="card"><div class="stat-top">Total employees <span class="stat-icon">♙</span></div><div class="stat-value" id="statEmployees">0</div><div class="stat-note">Across all client companies</div></div>
+      <div class="card"><div class="stat-top">Present today <span class="stat-icon">✓</span></div><div class="stat-value" id="statPresent">0</div><div class="stat-note">Based on attendance marked today</div></div>
+      <div class="card"><div class="stat-top">Advances outstanding <span class="stat-icon">₹</span></div><div class="stat-value" id="statAdvance">₹0</div><div class="stat-note">Recorded advances less repayments</div></div>
+      <div class="card"><div class="stat-top">Client companies <span class="stat-icon">▤</span></div><div class="stat-value" id="statCompanies">4</div><div class="stat-note">Companies receiving manpower</div></div>
+    </div>
+    <div class="grid two-col">
+      <div class="card"><div class="section-head"><div><h3>Companies overview</h3><p>Employee strength by client company</p></div><button class="link-btn" data-goto="companies">View all →</button></div><div class="company-list" id="dashboardCompanies"></div></div>
+      <div class="card"><div class="section-head"><div><h3>Quick actions</h3><p>Common workforce tasks</p></div></div><div class="company-list">
+        <button class="btn" data-action="addEmployee">＋ Add a new employee</button>
+        <button class="btn" data-goto="attendance">▣ Mark attendance</button>
+        <button class="btn" data-goto="advances">₹ Record an advance</button>
+        <div class="notice" style="margin:5px 0 0">Advance entries are only recorded in this version. They are not automatically deducted from fixed monthly salaries.</div>
+      </div></div>
+    </div>
+  </section>
+
+  <section class="page" id="companies">
+    <div class="notice">RLC is the central manpower contractor. These are the four client companies where RLC staff are deployed.</div>
+    <div class="grid" id="companyCards" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))"></div>
+  </section>
+
+  <section class="page" id="employees">
+    <div class="toolbar"><input id="employeeSearch" placeholder="Search employee name or ID…" style="flex:1;min-width:180px"><select id="employeeCompany"><option value="">All companies</option></select><button class="btn primary" id="addEmployeeBtn">＋ Add employee</button></div>
+    <div class="table-wrap"><table><thead><tr><th>Employee</th><th>Company</th><th>Monthly salary</th><th>Advance balance</th><th>Status</th><th>Action</th></tr></thead><tbody id="employeeRows"></tbody></table></div>
+  </section>
+
+  <section class="page" id="attendance">
+    <div class="toolbar"><input type="date" id="attendanceDate"><select id="attendanceCompany"><option value="">Select company</option></select><button class="btn" id="markAllPresent">Mark all present</button><button class="btn primary" id="saveAttendance">Save attendance</button></div>
+    <div class="notice">Choose a company and date, then mark each employee. Attendance is recorded separately from salary and advance balances.</div>
+    <div class="table-wrap"><table><thead><tr><th>Employee</th><th>Monthly salary</th><th>Attendance</th></tr></thead><tbody id="attendanceRows"><tr><td colspan="3" class="empty">Select a company to load employees.</td></tr></tbody></table></div>
+  </section>
+
+  <section class="page" id="advances">
+    <div class="toolbar"><input id="advanceSearch" placeholder="Search employee…" style="flex:1;min-width:160px"><select id="advanceCompany"><option value="">All companies</option></select><button class="btn primary" id="addAdvanceBtn">＋ Record transaction</button></div>
+    <div class="notice">Record money given to a worker as an advance, or record a repayment. This ledger does not automatically change or deduct monthly salary.</div>
+    <div class="table-wrap"><table><thead><tr><th>Date</th><th>Employee</th><th>Company</th><th>Transaction</th><th>Amount</th><th>Running balance</th><th>Note</th></tr></thead><tbody id="advanceRows"></tbody></table></div>
+  </section>
+</main>
+</div>
+</div>
+
+<div class="modal-backdrop" id="modalBackdrop"><div class="modal"><div class="modal-head"><h3 id="modalTitle">Add employee</h3><button class="close" id="closeModal">×</button></div><div id="modalBody"></div></div></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+const SUPABASE_URL = "https://vykdzhzwdkdtfujgyifv.supabase.co";
+const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_FO_YYR_guoQbFQOsBACovw_CZ338eE4";
+const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
+
+const COMPANY_NAMES=["Priyam Enterprises","Mangalam Polyvinyl","Coards Cablel","Balaji Enterprises"];
+const today=()=>new Date().toLocaleDateString("en-CA");
+let data={companies:[],employees:[],attendance:[],transactions:[]};
+let currentUser=null;
+const loginScreen=document.getElementById("loginScreen");
+const appShell=document.getElementById("appShell");
+const loginError=document.getElementById("loginError");
+
+function money(n){return new Intl.NumberFormat("en-IN",{style:"currency",currency:"INR",maximumFractionDigits:0}).format(Number(n)||0)}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function companyName(id){return data.companies.find(c=>c.id===id)?.name||"Unknown company"}
+function empName(id){return data.employees.find(e=>e.id===id)?.name||"Unknown employee"}
+function balance(id){return data.transactions.filter(t=>t.employeeId===id).reduce((s,t)=>s+(t.type==="Advance"?Number(t.amount):-Number(t.amount)),0)}
+function totalBalance(){return data.employees.reduce((s,e)=>s+balance(e.id),0)}
+function showApp(show){loginScreen.style.display=show?"none":"grid";appShell.style.display=show?"block":"none"}
+function setError(message){loginError.textContent=message||""}
+function friendlyError(error){console.error(error);return error?.message||"Something went wrong. Please try again."}
+
+async function signIn(email,password){
+  const {data:result,error}=await db.auth.signInWithPassword({email,password});
+  if(error) throw error;
+  currentUser=result.user;
+  await loadAll();
+  showApp(true);
+}
+document.getElementById("loginForm").addEventListener("submit",async e=>{
+  e.preventDefault();setError("");
+  const btn=document.getElementById("loginSubmit");btn.disabled=true;btn.textContent="Signing in…";
+  try{await signIn(document.getElementById("loginEmail").value.trim(),document.getElementById("loginPassword").value)}
+  catch(err){setError(friendlyError(err))}
+  finally{btn.disabled=false;btn.textContent="Sign in"}
+});
+document.getElementById("signOutBtn").onclick=async()=>{
+  await db.auth.signOut();currentUser=null;showApp(false);
+  document.getElementById("loginPassword").value="";
+};
+db.auth.onAuthStateChange(async(event,session)=>{
+  if(event==="SIGNED_OUT"){currentUser=null;showApp(false)}
+});
+
+async function loadAll(){
+  const [c,e,a,t]=await Promise.all([
+    db.from("companies").select("*").order("name"),
+    db.from("employees").select("*").order("created_at"),
+    db.from("attendance").select("*"),
+    db.from("advance_transactions").select("*").order("transaction_date")
+  ]);
+  for(const r of [c,e,a,t]) if(r.error) throw r.error;
+  data.companies=(c.data||[]).map(x=>({id:x.id,name:x.name}));
+  data.employees=(e.data||[]).map(x=>({id:x.id,name:x.full_name,companyId:x.company_id,salary:Number(x.monthly_salary),phone:x.phone||"",joiningDate:x.joining_date||"",active:x.is_active,employeeCode:x.employee_code}));
+  data.attendance=(a.data||[]).map(x=>({id:x.id,employeeId:x.employee_id,date:x.attendance_date,status:x.status}));
+  data.transactions=(t.data||[]).map(x=>({id:x.id,employeeId:x.employee_id,type:x.transaction_type,amount:Number(x.amount),date:x.transaction_date,note:x.note||"",createdAt:new Date(x.created_at).getTime()}));
+  renderAll();
+}
+
+function setPage(id){document.querySelectorAll(".page").forEach(p=>p.classList.toggle("active",p.id===id));document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.page===id));document.getElementById("pageTitle").textContent=({dashboard:"Dashboard",companies:"Companies",employees:"Employees",attendance:"Attendance",advances:"Advance register"})[id];document.getElementById("sidebar").classList.remove("open");renderAll()}
+document.querySelectorAll("[data-page]").forEach(b=>b.addEventListener("click",()=>setPage(b.dataset.page)));
+document.querySelectorAll("[data-goto]").forEach(b=>b.addEventListener("click",()=>setPage(b.dataset.goto)));
+document.getElementById("menuBtn").onclick=()=>document.getElementById("sidebar").classList.toggle("open");
+document.getElementById("todayLabel").textContent=new Date().toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+document.getElementById("attendanceDate").value=today();
+function fillCompanySelect(el,allLabel){const current=el.value;el.innerHTML=(allLabel?`<option value="">${allLabel}</option>`:"<option value=''>Select company</option>")+data.companies.map(c=>`<option value="${c.id}">${esc(c.name)}</option>`).join("");if([...el.options].some(o=>o.value===current))el.value=current}
+function renderDashboard(){
+ document.getElementById("statEmployees").textContent=data.employees.filter(e=>e.active!==false).length;
+ document.getElementById("statCompanies").textContent=data.companies.length;
+ document.getElementById("statPresent").textContent=data.attendance.filter(a=>a.date===today()&&a.status==="Present").length;
+ document.getElementById("statAdvance").textContent=money(totalBalance());
+ document.getElementById("dashboardCompanies").innerHTML=data.companies.map(c=>{const count=data.employees.filter(e=>e.companyId===c.id&&e.active!==false).length;return `<div class="company-row"><div class="company-symbol">${esc(c.name.split(" ").map(x=>x[0]).join("").slice(0,2))}</div><div><strong>${esc(c.name)}</strong><small>${count} active employee${count===1?"":"s"}</small></div><span class="push pill">${count} staff</span></div>`}).join("");
+}
+function renderCompanies(){document.getElementById("companyCards").innerHTML=data.companies.map(c=>{const list=data.employees.filter(e=>e.companyId===c.id&&e.active!==false);return `<div class="card"><div class="company-symbol" style="margin-bottom:14px">▤</div><h3 style="margin:0 0 5px">${esc(c.name)}</h3><div class="muted" style="font-size:12px">${list.length} active employees</div><div style="margin-top:16px;border-top:1px solid var(--line);padding-top:12px;display:flex;justify-content:space-between"><span class="muted">Monthly salary total</span><strong>${money(list.reduce((s,e)=>s+Number(e.salary),0))}</strong></div><button class="link-btn" style="padding:12px 0 0" onclick="filterCompany('${c.id}')">View employees →</button></div>`}).join("")}
+function filterCompany(id){document.getElementById("employeeCompany").value=id;setPage("employees");renderEmployees()}
+function renderEmployees(){
+ const q=document.getElementById("employeeSearch").value.toLowerCase(),co=document.getElementById("employeeCompany").value;
+ const list=data.employees.filter(e=>(e.name+" "+e.id).toLowerCase().includes(q)&&(!co||e.companyId===co));
+ document.getElementById("employeeRows").innerHTML=list.length?list.map(e=>`<tr><td><strong>${esc(e.name)}</strong><br><span class="muted">${esc(e.employeeCode||e.id)} · ${esc(e.phone||"No phone")}</span></td><td>${esc(companyName(e.companyId))}</td><td>${money(e.salary)}</td><td><span class="balance">${money(balance(e.id))}</span></td><td><span class="pill ${e.active===false?"red":"green"}">${e.active===false?"Inactive":"Active"}</span></td><td><div class="actions"><button class="link-btn" onclick="editEmployee('${e.id}')">Edit</button><button class="link-btn" onclick="quickAdvance('${e.id}')">＋ Advance</button></div></td></tr>`).join(""):`<tr><td colspan="6" class="empty"><b>No employees found</b>Add an employee to begin keeping RLC records.</td></tr>`;
+}
+function renderAttendance(){
+ const co=document.getElementById("attendanceCompany").value,date=document.getElementById("attendanceDate").value;
+ const list=data.employees.filter(e=>e.companyId===co&&e.active!==false);
+ document.getElementById("attendanceRows").innerHTML=!co?`<tr><td colspan="3" class="empty">Select a company to load employees.</td></tr>`:list.length?list.map(e=>{const a=data.attendance.find(x=>x.employeeId===e.id&&x.date===date);const status=a?.status||"Absent";return `<tr><td><strong>${esc(e.name)}</strong><br><span class="muted">${esc(e.employeeCode||e.id)}</span></td><td>${money(e.salary)}</td><td><select class="attendance-status" data-id="${e.id}"><option ${status==="Present"?"selected":""}>Present</option><option ${status==="Absent"?"selected":""}>Absent</option><option ${status==="Half-day"?"selected":""}>Half-day</option><option ${status==="Leave"?"selected":""}>Leave</option></select></td></tr>`}).join(""):`<tr><td colspan="3" class="empty">No active employees in this company yet.</td></tr>`;
+}
+function renderAdvances(){
+ const q=document.getElementById("advanceSearch").value.toLowerCase(),co=document.getElementById("advanceCompany").value;
+ const tx=[...data.transactions].filter(t=>(empName(t.employeeId)).toLowerCase().includes(q)&&(!co||data.employees.find(e=>e.id===t.employeeId)?.companyId===co)).sort((a,b)=>a.date.localeCompare(b.date)||a.createdAt-b.createdAt);
+ const running={};data.employees.forEach(e=>running[e.id]=0);
+ const all=[...data.transactions].sort((a,b)=>a.date.localeCompare(b.date)||a.createdAt-b.createdAt);
+ const balanceAfter={};all.forEach(t=>{running[t.employeeId]=(running[t.employeeId]||0)+(t.type==="Advance"?Number(t.amount):-Number(t.amount));balanceAfter[t.id]=running[t.employeeId]});
+ document.getElementById("advanceRows").innerHTML=tx.length?[...tx].reverse().map(t=>`<tr><td>${esc(t.date)}</td><td><strong>${esc(empName(t.employeeId))}</strong></td><td>${esc(companyName(data.employees.find(e=>e.id===t.employeeId)?.companyId))}</td><td><span class="pill ${t.type==="Advance"?"green":""}">${esc(t.type)}</span></td><td>${t.type==="Advance"?"+":"−"}${money(t.amount)}</td><td class="balance">${money(balanceAfter[t.id])}</td><td>${esc(t.note||"—")}</td></tr>`).join(""):`<tr><td colspan="7" class="empty"><b>No transactions yet</b>Record an advance or repayment to create an employee ledger.</td></tr>`;
+}
+function renderAll(){fillCompanySelect(document.getElementById("employeeCompany"),"All companies");fillCompanySelect(document.getElementById("attendanceCompany"),"Select company");fillCompanySelect(document.getElementById("advanceCompany"),"All companies");renderDashboard();renderCompanies();renderEmployees();renderAttendance();renderAdvances()}
+const backdrop=document.getElementById("modalBackdrop"),body=document.getElementById("modalBody");
+function openModal(title,content){document.getElementById("modalTitle").textContent=title;body.innerHTML=content;backdrop.classList.add("show")}
+function closeModal(){backdrop.classList.remove("show")}
+document.getElementById("closeModal").onclick=closeModal;backdrop.addEventListener("click",e=>{if(e.target===backdrop)closeModal()});
+function employeeForm(e={}){openModal(e.id?"Edit employee":"Add employee",`<form id="employeeForm"><div class="form-grid">
+<div class="field full"><label>Full name *</label><input name="name" required value="${esc(e.name||"")}" placeholder="Employee name"></div>
+<div class="field"><label>Company *</label><select name="companyId" required>${data.companies.map(c=>`<option value="${c.id}" ${e.companyId===c.id?"selected":""}>${esc(c.name)}</option>`).join("")}</select></div>
+<div class="field"><label>Monthly salary (₹) *</label><input name="salary" type="number" min="0" step="1" required value="${e.salary??""}" placeholder="e.g. 12000"></div>
+<div class="field"><label>Phone number</label><input name="phone" inputmode="tel" value="${esc(e.phone||"")}" placeholder="Optional"></div>
+<div class="field"><label>Joining date</label><input name="joiningDate" type="date" value="${e.joiningDate||today()}"></div>
+<div class="field full"><label>Employee status</label><select name="active"><option value="true" ${e.active===false?"":"selected"}>Active</option><option value="false" ${e.active===false?"selected":""}>Inactive</option></select></div>
+</div><div class="modal-actions"><button type="button" class="btn" onclick="closeModal()">Cancel</button><button class="btn primary" type="submit">Save employee</button></div></form>`);
+ document.getElementById("employeeForm").onsubmit=async ev=>{ev.preventDefault();const f=new FormData(ev.target),obj={full_name:f.get("name").trim(),company_id:f.get("companyId"),monthly_salary:Number(f.get("salary")),phone:f.get("phone").trim()||null,joining_date:f.get("joiningDate")||null,is_active:f.get("active")==="true"};try{const result=e.id?await db.from("employees").update(obj).eq("id",e.id).select().single():await db.from("employees").insert(obj).select().single();if(result.error)throw result.error;closeModal();await loadAll()}catch(err){alert(friendlyError(err))}};
+}
+function editEmployee(id){const e=data.employees.find(x=>x.id===id);if(e)employeeForm(e)}
+function quickAdvance(id){advanceForm(id)}
+function advanceForm(employeeId=""){if(!data.employees.length){alert("Add an employee first.");return}openModal("Record advance transaction",`<form id="advanceForm"><div class="form-grid">
+<div class="field full"><label>Employee *</label><select name="employeeId" required>${data.employees.filter(e=>e.active!==false).map(e=>`<option value="${e.id}" ${employeeId===e.id?"selected":""}>${esc(e.name)} — ${esc(companyName(e.companyId))}</option>`).join("")}</select></div>
+<div class="field"><label>Transaction type *</label><select name="type"><option>Advance</option><option>Repayment</option></select></div>
+<div class="field"><label>Amount (₹) *</label><input name="amount" type="number" min="1" step="1" required placeholder="Amount"></div>
+<div class="field"><label>Date *</label><input name="date" type="date" required value="${today()}"></div>
+<div class="field"><label>Note</label><input name="note" placeholder="Optional note"></div>
+</div><div class="notice" style="margin-top:14px">This transaction updates only the employee's advance ledger. It will not be deducted from salary automatically.</div><div class="modal-actions"><button type="button" class="btn" onclick="closeModal()">Cancel</button><button class="btn primary" type="submit">Save transaction</button></div></form>`);
+ document.getElementById("advanceForm").onsubmit=async ev=>{ev.preventDefault();const f=new FormData(ev.target),id=f.get("employeeId"),type=f.get("type"),amount=Number(f.get("amount"));if(type==="Repayment"&&amount>balance(id)){alert("Repayment cannot be greater than the current outstanding advance.");return}try{const {error}=await db.from("advance_transactions").insert({employee_id:id,transaction_type:type,amount,transaction_date:f.get("date"),note:f.get("note").trim()||null});if(error)throw error;closeModal();await loadAll()}catch(err){alert(friendlyError(err))}};
+}
+document.getElementById("addEmployeeBtn").onclick=()=>employeeForm();
+document.getElementById("addAdvanceBtn").onclick=()=>advanceForm();
+document.querySelector('[data-action="addEmployee"]').onclick=()=>employeeForm();
+document.getElementById("employeeSearch").oninput=renderEmployees;document.getElementById("employeeCompany").onchange=renderEmployees;
+document.getElementById("advanceSearch").oninput=renderAdvances;document.getElementById("advanceCompany").onchange=renderAdvances;
+document.getElementById("attendanceCompany").onchange=renderAttendance;document.getElementById("attendanceDate").onchange=renderAttendance;
+document.getElementById("markAllPresent").onclick=()=>{document.querySelectorAll(".attendance-status").forEach(s=>s.value="Present")};
+document.getElementById("saveAttendance").onclick=async()=>{const date=document.getElementById("attendanceDate").value;if(!date){alert("Choose a date.");return}const selects=[...document.querySelectorAll(".attendance-status")];if(!selects.length){alert("Select a company with employees first.");return}const rows=selects.map(s=>({employee_id:s.dataset.id,attendance_date:date,status:s.value}));try{const {error}=await db.from("attendance").upsert(rows,{onConflict:"employee_id,attendance_date"});if(error)throw error;await loadAll();alert("Attendance saved to the cloud.")}catch(err){alert(friendlyError(err))}};
+(async()=>{
+ const {data:{session},error}=await db.auth.getSession();
+ if(error){setError(error.message);return}
+ if(session){currentUser=session.user;try{await loadAll();showApp(true)}catch(err){setError(friendlyError(err));showApp(false)}}
+ else showApp(false);
+})();
+</script>
+</body>
+</html>
